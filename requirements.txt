@@ -1,0 +1,6 @@
+# PFO 3 — Sistema distribuido cliente-servidor con sockets
+#
+# Este proyecto usa ÚNICAMENTE la librería estándar de Python (socket, threading,
+# queue, json, struct, argparse, uuid, math, time). No requiere instalar dependencias.
+#
+# Requisito: Python 3.8 o superior.
